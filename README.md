@@ -1,2 +1,2 @@
 # zytrix-os-1.0.1
-zytrix os
+zytrix os install iso in releases
